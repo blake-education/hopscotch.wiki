@@ -92,7 +92,7 @@ end
 ```
 
 ### Testing Services
-Hopscotch services can handle only one flow or can be composed of multiple flows combined with Hopscotch::StepComposer. Based on different scenarios, different levels of testing must be done for a service. Normally it can be seen as a unit test.
+Hopscotch services can either handle one flow or be composed of multiple flows (combined using Hopscotch::StepComposer). Based on different scenarios, different levels of testing must be done for a service. Normally it can be implemented as a unit test.
 Below is an example:
 
 ```ruby
@@ -122,4 +122,4 @@ end
 ```
 
 ### Testing Workflow Caller
-Same as workflow itself, the caller of the workflow is better to be an integration type of test. it is also not easy to stub the success/failure calls that are passed to the workflow in order to test the flow.
+Same as workflow itself, the caller of the workflow is better to be an integration test. It is also not easy to stub the success/failure calls that are passed to the workflow in order to test the flow.
