@@ -13,7 +13,7 @@ In cases when you need to validate a list of inputs to a Workflow or Service, th
 
 ### Validation as the first step of Workflow
 
-Below is an example of a workflow that has a seperate step for validating params.
+Below is an example of a workflow that has a separate step for validating params.
 Note that the validation step can be extracted into a seperate service as well.
 
 ```ruby
