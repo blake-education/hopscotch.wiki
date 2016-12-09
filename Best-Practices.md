@@ -8,8 +8,8 @@
 
 In cases when you need to validate a list of inputs to a Workflow or Service, there are two ways to handle validation:
 
-1- to give that responsibility to the controller or the class/module that calls the workflow. So workflow can always assume that it receives the correct params.
-2- to handle validations as the first step/service of the workflow, so it always calls failure if validation fails.
+1. to give that responsibility to the controller or the class/module that calls the workflow. So workflow can always assume that it receives the correct params.
+2. to handle validations as the first step/service of the workflow, so it always calls failure if validation fails.
 
 ### Validation as the first step of Workflow
 
