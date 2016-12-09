@@ -48,10 +48,11 @@ end
 3. [Testing Workflow Caller](#testing-workflow-caller)
 
 ### Testing Workflows
-Testing Workflows can be done either as a unit test or an integration test.
+Testing Workflows can be done with either a unit or integration test.
 By unit testing the workflows, you are choosing to stub services and only test the flow of the workflow.
-However, a better way of testing workflows is to treat them like integration tests.
-In the example below, workflow test if treated like an integration test that tests success and failure of the workflow call with regard to different inputs. The advantage of this test is that if any failing changes are introduced later to this workflow or any of the corresponding services, they will be picked up with this test.
+However, a better way is to treat them like integration tests.
+
+In the example below, a workflow test is treated like an integration test that tests success and failure of the workflow call with regard to different inputs. The advantage of doing it this way is that any failing changes introduced to this workflow or any of the corresponding services later will be picked up.
 
 ```ruby
 describe AddStudentWorkflow do
